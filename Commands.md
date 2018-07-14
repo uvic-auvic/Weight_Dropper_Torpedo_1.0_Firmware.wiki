@@ -1,6 +1,9 @@
 |Command|Argument|Done?|Full Name|Function|Example|Returns|Calculation|
 |---|---|---|---|---|---|---|---|
-
+|RID|N/A|No|Return ID|Returns the board name|RID\n|Weight_Dropper_Torpedo_1.0\r\n|N/A|
+|FTx|1 or 2|No|Fire Torpedo| Fires the selected torpedo| FT1\n| ACK\r\n| N/A|
+|FTA|N/A|No|Fire All Torpedos| Fires all torpedos| FTA\n| ACK\r\n| N/A|
+|RMdyyy| 0 - 360| No| Rotate motor yyy degrees| Rotates the stepper motor the specified degrees in the specified direction| RM180\n| ACK\r\n| N/A|
 
 *All bytes are LSB*
 
